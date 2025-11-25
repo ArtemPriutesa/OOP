@@ -1,0 +1,49 @@
+#---------------------------------------------------------------------
+# C# / .NET / Visual Studio
+#---------------------------------------------------------------------
+
+## 1. Build and Debug Folders/Files
+# Ігноруємо проміжні та кінцеві результати збірки (Binaries)
+[Bb]in/
+[Oo]bj/
+# Файли налагодження (PDB) та інші
+*.pdb
+*.suo
+*.user
+*.log
+*.vspscc
+*.vssscc
+
+## 2. Visual Studio & Rider
+# Прихована папка з кешем та налаштуваннями Visual Studio
+.vs/
+# Папка з кешем Rider (JetBrains IDE)
+.idea/
+
+## 3. NuGet
+# Пакети NuGet
+packages/
+# Скомпільовані пакети NuGet
+*.nupkg
+# Кеш NuGet
+.nuget/
+# Директорія для старих стилів проектів (ігнорується, якщо використовується PackageReference)
+NuGet.Config
+
+## 4. Visual Studio Code
+# Ігноруємо локальний кеш та налаштування користувача VS Code
+.vscode/settings.json
+.vscode/*.user
+.vscode/extensions.json
+# Ігноруємо логі та кеш omnisharp (для VS Code)
+.omnisharp/
+omnisharp.json
+
+## 5. Temporary Files and OS Files
+# Файли, створені операційною системою
+*.~
+*.bak
+# MacOS
+.DS_Store
+# Linux/Unix
+*~
